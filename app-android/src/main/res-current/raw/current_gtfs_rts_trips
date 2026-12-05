@@ -206,15 +206,15 @@
 29401,0,'Lester',294
 29900,0,'Limebank/St Francis Xavier',299
 29901,0,'Manotick',299
-30100,0,'Carlingwood/Bayshore',301
-30101,0,'Richmond/Stittsville',301
+30100,0,'Carlingwood',301
+30101,0,'Richmond',301
 30201,0,'Cumberland/Sarsfield/Navan',302
-30200,0,'St-Laurent/Pl Orléans',302
-30300,0,'Carlingwood/Bayshore',303
-30301,0,'Carp/Dunrobin',303
-30400,0,'Billings Bridge/S Keys',304
-30401,0,'Greely/Metcalfe/Osgoode',304
-30500,0,'Carlingwood/Barrhaven',305
+30200,0,'St-Laurent',302
+30300,0,'Carlingwood',303
+30301,0,'Dunrobin/Carp',303
+30400,0,'Billings Bridge',304
+30401,0,'Osgoode/Metcalfe/Greely',304
+30500,0,'Carlingwood',305
 30501,0,'N Gower/Kars/Manotick',305
 40400,0,'Canadian Tire Ctr',404
 40500,0,'Canadian Tire Ctr',405
