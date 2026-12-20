@@ -102,9 +102,9 @@
 7300,0,'Limebank',73
 7301,0,'Tunney''s Pasture',73
 7400,0,'Limebank',74
-7401,0,'Tunney''s Pasture',74
+7401,0,'Tsses Chaudière',74
 7501,0,'Cambrian',75
-7500,0,'Rideau',75
+7500,0,'Rideau/Tsses Chaudière',75
 8000,0,'Barrhaven Ctr',80
 8001,0,'Tunney''s Pasture',80
 8101,0,'Bayshore',81
@@ -218,23 +218,22 @@
 30501,0,'N Gower/Kars/Manotick',305
 40400,0,'Canadian Tire Ctr',404
 40500,0,'Canadian Tire Ctr',405
+40501,0,'Trim',405
 40600,0,'Canadian Tire Ctr',406
-52600,0,'Blair',526
-52601,0,'Chapel Hill',526
-53901,0,'Blair',539
-53900,0,'Millennium',539
-56100,0,'Terry Fox',561
-56101,0,'Tunney''s Pasture',561
-56201,0,'Terry Fox',562
-56200,0,'Tunney''s Pasture',562
-56301,0,'Innovation',563
-56300,0,'Tunney''s Pasture',563
-56500,0,'Carling Campus',565
-56501,0,'Innovation',565
-56600,0,'Innovation',566
-56601,0,'Tunney''s Pasture',566
-58201,0,'Craig Henry',582
-58200,0,'Tunney''s Pasture',582
+52601,0,'Blair',526
+52600,0,'Chapel Hill',526
+53900,0,'Blair',539
+53901,0,'Millennium',539
+56101,0,'Terry Fox',561
+56100,0,'Tsses Chaudière',561
+56200,0,'Terry Fox',562
+56201,0,'Tsses Chaudière',562
+56300,0,'Innovation',563
+56301,0,'Tsses Chaudière',563
+56501,0,'Carling Campus',565
+56500,0,'Innovation',565
+56601,0,'Innovation',566
+56600,0,'Tunney''s Pasture',566
 60200,0,'De La Salle',602
 60201,0,'Rideau',602
 60601,0,'Immaculata',606
@@ -334,5 +333,4 @@
 69701,0,'Ridgemont',697
 69801,0,'Blohm',698
 69800,0,'St Pat''s',698
-500000101,0,'Blair',5000001
 500000100,0,'Lyon',5000001
